@@ -1,0 +1,13 @@
+{
+    "users": {
+        "tifabandira@gmail.com": {
+            "password": "egwrgr",
+            "tasks": [
+                {
+                    "id": 1,
+                    "text": "wrtgwrgt"
+                }
+            ]
+        }
+    }
+}

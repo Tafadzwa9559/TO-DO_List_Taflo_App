@@ -1,0 +1,27 @@
+A clean to-do list where tasks are saved on the backend.
+
+Features
++Signup + Login
++Add, edit and delete tasks
++Backend stores tasks in a simple JSON file
++Modern UI
++Tech 
+ --Frontend: Html / CSS / JS
+ --Backend: Python (Flask)
+ --Storage: JSON or SQLite
+
+
+Project Structure
+
+todo-app
+__backend/
+  ---app.py
+  ---data.json
+
+__frontend/
+  ---index.html  (Login + SignUp)
+  ---todo.html (To-Do App)
+  ---style.css
+  ---script.js
+
+__README.md
